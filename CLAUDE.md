@@ -32,7 +32,7 @@ This file provides essential guidance to Claude Code (claude.ai/code) when worki
 
 ### MANDATORY REQUIREMENTS
 - **COMMIT** after every completed task/phase - no exceptions
-- **GITHUB BACKUP** - Push to GitHub after every commit to maintain backup: `git push origin main`
+- **GITHUB BACKUP** - Push to GitHub after every commit to maintain backup: `git push origin master`
 - **USE TASK AGENTS** for all long-running operations (>30 seconds) - Bash commands stop when context switches
 - **TODOWRITE** for complex tasks (3+ steps) - parallel agents - git checkpoints - test validation
 - **READ FILES FIRST** before editing - Edit/Write tools will fail if you didn't read the file first
@@ -42,7 +42,7 @@ This file provides essential guidance to Claude Code (claude.ai/code) when worki
 ### EXECUTION PATTERNS
 - **PARALLEL TASK AGENTS** - Launch multiple Task agents simultaneously for maximum efficiency
 - **SYSTEMATIC WORKFLOW** - TodoWrite - Parallel agents - Git checkpoints - GitHub backup - Test validation
-- **GITHUB BACKUP WORKFLOW** - After every commit: `git push origin main` to maintain GitHub backup
+- **GITHUB BACKUP WORKFLOW** - After every commit: `git push origin master` to maintain GitHub backup
 - **BACKGROUND PROCESSING** - ONLY Task agents can run true background operations
 
 ### MANDATORY PRE-TASK COMPLIANCE CHECK
@@ -104,7 +104,7 @@ Project/
 
 After every commit, always run:
 ```bash
-git push origin main
+git push origin master
 ```
 
 This ensures:
@@ -144,7 +144,7 @@ python -m src.main.python.core.main
 python -m flake8 src/
 
 # Git workflow
-git add . && git commit -m "message" && git push origin main
+git add . && git commit -m "message" && git push origin master
 ```
 
 ---
